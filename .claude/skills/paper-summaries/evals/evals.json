@@ -1,0 +1,23 @@
+{
+  "skill_name": "paper-summaries",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "public/bibtex に新しい論文の bib を追加して、PDF も local/preprint に置きました。local/papers.csv に、まだサマリのない論文の行を追加してください。",
+      "expected_output": "find_targets で未作成のキーを特定し、本文抽出、下書き、別エージェントによる敵対的レビュー、根拠確認の上での修正、(事実修正があれば) 再検証を経て、assemble で local/papers.csv の末尾に行が追記される。既存行と並び順は変わらず、英語200〜250語・日本語600〜750字・各8文を満たし、指摘の内訳と検証した数値の数が報告される。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "garg2021stress のサマリの数値が怪しい気がします。論文と突き合わせて直してください。",
+      "expected_output": "--ids garg2021stress で対象を絞り、既存サマリを敵対的レビューにかけ、論文からの根拠付きで指摘を検証して修正し、assemble で同じ行をその場で更新する。変更点と却下した指摘が報告される。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "テスト用に、local/papers.csv から garg2021stress の行を除いたコピーを <sandbox>/papers.csv として用意しました。本番ファイルには触れずに、このコピーに garg2021stress の行を追加してください。PDF は public/preprint/garg2021stress.pdf です。",
+      "expected_output": "各スクリプトに --csv <sandbox>/papers.csv を付けて同じ手順を実行し、本番の local/papers.csv は変更されない。追加された行は分量基準を満たし、論文の数値 (WESAD 15名、Random Forest F1 83.34、3クラス 65.73 など) と一致する。",
+      "files": []
+    }
+  ]
+}
