@@ -4,7 +4,7 @@ title: "Publications"
 
 ## Journal Papers
 
-@[references](cisse2026detect carreon2026using dai2026estimating melo2026senscogar ueshima2026sipsense bhatt2026from mitsuyama2025deep watanabe2025eyeunderstand takita2025comparative iwatsuru2025enhancing watanabe2025trackthink bhatt2025abcde melo2025automatic yamaoka2025img2vocab kennel2025gaze bhatt2024estimating santhosh2024gaze dembinsky2024gaze bhatt2024appearance ramachandra2024enhancing santhosh2024toward santhosh2023multimodal watanabe2023engauge chen2022quantitative vargo2022obtaining watanabe2021discaas brishtel2020mind amft2015making)
+@[references](mitsuyama2026variation cisse2026detect carreon2026using dai2026estimating melo2026senscogar ueshima2026sipsense bhatt2026from mitsuyama2025deep watanabe2025eyeunderstand takita2025comparative iwatsuru2025enhancing watanabe2025trackthink bhatt2025abcde melo2025automatic yamaoka2025img2vocab kennel2025gaze bhatt2024estimating santhosh2024gaze dembinsky2024gaze bhatt2024appearance ramachandra2024enhancing santhosh2024toward santhosh2023multimodal watanabe2023engauge chen2022quantitative vargo2022obtaining watanabe2021discaas brishtel2020mind amft2015making)
 
 ## Book Chapters
 
@@ -19,6 +19,8 @@ title: "Publications"
 @[references](ishimaru2021confidence)
 
 ## Domestic Conference Papers
+
+1. 落合 梓香, 野々宮 悠太, 河合 稜太, 新谷 歩, 黄瀬 浩一 and <u>石丸 翔也</u>. <b>大規模言語モデルを用いた臨床疑問からのPECO自動推定​：パイプラインシステムの設計と評価</b>. 第46回医療情報学連合大会 (第27回日本医療情報学会学術大会), 2023.
 
 1. 琴浦 陽南, 山本 航平, 堀川 昴輝, 高本 凌平, 野々宮 悠太, 岩下 雄一郎, 栗生 薫, <u>石丸 翔也</u>, 仲子 聡一郎, 岡村 浩史, 岩村 雅一, 黄瀬 浩一 and 新谷 歩. <b>臨床テーブルデータと胸部X線画像を統合したツリー系機械学習モデルによる COVID-19 患者の予後予測</b>. 第43回医療情報学連合大会 (第24回日本医療情報学会学術大会), 2023.
 
