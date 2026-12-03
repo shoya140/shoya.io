@@ -16,13 +16,14 @@ eyecatch: "/img/icon_portrait.jpg"
 
 |||
 |:---:|:---|
-|<tt>2023-*&nbsp;&nbsp;&nbsp;</tt>|Professor, <span class="no-wrap"><a href="https://www.omu.ac.jp/i/en/">Osaka Metropolitan University</a></span>|
-|<tt>2014-*&nbsp;&nbsp;&nbsp;</tt>|Researcher, <span class="no-wrap"><a href="http://www.kmd.keio.ac.jp/">Keio Media Design Research Institute</a></span>|
-|<tt>2023-2025</tt>|Project Professor, <span class="no-wrap"><a href="https://www.omu.ac.jp/i/en/">Osaka Metropolitan University</a></span>|
-|<tt>2022-2023</tt>|Visiting Associate Professor, <span class="no-wrap"><a href="https://www.upc-osaka.ac.jp/new-univ/en-research/">Osaka Metropolitan University</a></span>|
-|<tt>2021-2023</tt>|Junior Professor (PI), <span class="no-wrap"><a href="https://www.uni-kl.de">University of Kaiserslautern</a></span>|
+|<tt>2025-*&nbsp;&nbsp;&nbsp;</tt>|Professor, <span class="no-wrap"><a href="https://www.omu.ac.jp/i/en/">Organization for Research Promotion, Osaka Metropolitan University</a></span>|
+|<tt>2025-*&nbsp;&nbsp;&nbsp;</tt>|Professor, <span class="no-wrap"><a href="https://www.omu.ac.jp/i/en/">Graduate School of Informatics, Osaka Metropolitan University</a></span>|
+|<tt>2023-2025</tt>|Project Professor, <span class="no-wrap"><a href="https://www.omu.ac.jp/i/en/">Graduate School of Informatics, Osaka Metropolitan University</a></span>|
+|<tt>2022-2023</tt>|Visiting Associate Professor, <span class="no-wrap"><a href="https://www.upc-osaka.ac.jp/new-univ/en-research/">Graduate School of Informatics, OMU</a></span>|
+|<tt>2021-2023</tt>|Junior Professor, <span class="no-wrap"><a href="https://www.uni-kl.de">University of Kaiserslautern</a></span>|
 |<tt>2016-2022</tt>|Visiting Researcher, <span class="no-wrap"><a href="http://www.osakafu-u.ac.jp/english/">Osaka Prefecture University</a></span>|
 |<tt>2016-2019</tt>|Research Associate, <span class="no-wrap"><a href="https://www.uni-kl.de">University of Kaiserslautern</a></span>|
+|<tt>2014-2024</tt>|Researcher, <span class="no-wrap"><a href="http://www.kmd.keio.ac.jp/">Keio Media Design Research Institute</a></span>|
 
 ## Industrial Work Experience
 

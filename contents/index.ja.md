@@ -16,13 +16,14 @@ eyecatch: "/img/icon_portrait.jpg"
 
 |||
 |:---:|:---|
-|<tt>2025-現在</tt>|<a href="https://www.omu.ac.jp/i-academy/">大阪公立大学 イノベーションアカデミー共創研究院</a> <span class="no-wrap">教授</span>|
-|<tt>2014-現在</tt>|<a href="http://www.kmd.keio.ac.jp/jp/">慶應義塾大学 KMD研究所</a> <span class="no-wrap">研究員</span>|
-|<tt>2023-2025</tt>|<a href="https://www.omu.ac.jp/i/">大阪公立大学 大学院情報学研究科</a> <span class="no-wrap">特任教授</span>|
-|<tt>2022-2023</tt>|<a href="https://www.omu.ac.jp/i/">大阪公立大学 大学院情報学研究科</a> <span class="no-wrap">客員准教授</span>|
-|<tt>2021-2023</tt>|<a href="https://www.uni-kl.de">カイザースラウテルン工科大学</a> <span class="no-wrap">ジュニア教授 (PI)</span>|
+|<tt>2025-現在</tt>|<a href="https://www.omu.ac.jp/i-academy/">大阪公立大学 研究推進機構 イノベーションアカデミー共創研究院</a> <span class="no-wrap">教授</span>|
+|<tt>2025-現在</tt>|<a href="https://www.omu.ac.jp/i/">大阪公立大学 大学院情報学研究科 基幹情報学専攻</a> <span class="no-wrap">教授 (兼任)</span>|
+|<tt>2023-2025</tt>|<a href="https://www.omu.ac.jp/i/">大阪公立大学 大学院情報学研究科 基幹情報学専攻</a> <span class="no-wrap">特任教授</span>|
+|<tt>2022-2023</tt>|<a href="https://www.omu.ac.jp/i/">大阪公立大学 大学院情報学研究科 基幹情報学専攻</a> <span class="no-wrap">客員准教授</span>|
+|<tt>2021-2023</tt>|<a href="https://www.uni-kl.de">カイザースラウテルン工科大学</a> <span class="no-wrap">ジュニアプロフェッサー</span>|
 |<tt>2016-2022</tt>|<a href="http://www.osakafu-u.ac.jp/">大阪府立大学</a> <span class="no-wrap">客員研究員</span>|
 |<tt>2016-2019</tt>|<a href="https://www.uni-kl.de">カイザースラウテルン工科大学</a> <span class="no-wrap">リサーチアソシエイト</span>|
+|<tt>2014-2024</tt>|<a href="http://www.kmd.keio.ac.jp/jp/">慶應義塾大学 KMD研究所</a> <span class="no-wrap">研究員</span>|
 
 ## 職歴 (企業)
 
