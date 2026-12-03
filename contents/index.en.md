@@ -7,7 +7,7 @@ eyecatch: "/img/icon_portrait.jpg"
 
 <div class="bio">
     <img src="/img/icon_portrait.jpg" class="image-portrait" width="130px" height="130px" alt="Shoya Ishimaru">
-    <p>Shoya Ishimaru is a Professor at Osaka Metropolitan University and the CEO of Affectify Inc. He formally worked as a Junior Professor (PI) at the University of Kaiserslautern, a Senior Researcher at the German Research Center for Artificial Intelligence (DFKI), and a Co-Founder CRO at Alphaben. He received his PhD in Engineering at the University of Kaiserslautern and the title of MITOU Super Creator by the Ministry of Economy, Trade, and Industry in Japan. His research interest is to invent new technologies augmenting human intellect [<a href="https://scholar.google.com/citations?user=052bgSAAAAAJ">Google Scholar</a>].</p>
+    <p>Shoya Ishimaru is a Professor at Osaka Metropolitan University and the CEO of Affectify Inc. He formerly worked as a Junior Professor (PI) at the University of Kaiserslautern, a Senior Researcher at the German Research Center for Artificial Intelligence (DFKI), and a Co-Founder CRO at Alphaben. He received his PhD in Engineering at the University of Kaiserslautern and the title of MITOU Super Creator by the Ministry of Economy, Trade, and Industry in Japan. His research interest is to invent new technologies augmenting human intellect [<a href="https://scholar.google.com/citations?user=052bgSAAAAAJ">Google Scholar</a>].</p>
 </div>
 
 ![ ](/img/topics.png)
@@ -16,7 +16,7 @@ eyecatch: "/img/icon_portrait.jpg"
 
 |||
 |:---:|:---|
-|<tt>2025-*&nbsp;&nbsp;&nbsp;</tt>|Professor, <span class="no-wrap"><a href="https://www.omu.ac.jp/i/en/">Organization for Research Promotion, Osaka Metropolitan University</a></span>|
+|<tt>2025-*&nbsp;&nbsp;&nbsp;</tt>|Professor, <span class="no-wrap"><a href="https://www.omu.ac.jp/i-academy/">Organization for Research Promotion, Osaka Metropolitan University</a></span>|
 |<tt>2025-*&nbsp;&nbsp;&nbsp;</tt>|Professor, <span class="no-wrap"><a href="https://www.omu.ac.jp/i/en/">Graduate School of Informatics, Osaka Metropolitan University</a></span>|
 |<tt>2023-2025</tt>|Project Professor, <span class="no-wrap"><a href="https://www.omu.ac.jp/i/en/">Graduate School of Informatics, Osaka Metropolitan University</a></span>|
 |<tt>2022-2023</tt>|Visiting Associate Professor, <span class="no-wrap"><a href="https://www.upc-osaka.ac.jp/new-univ/en-research/">Graduate School of Informatics, OMU</a></span>|
@@ -30,6 +30,7 @@ eyecatch: "/img/icon_portrait.jpg"
 |||
 |:---:|:---|
 |<tt>2023-*&nbsp;&nbsp;&nbsp;</tt>|Co-Founder & Chief Executive Officer (CEO), <a href="https://affectify.jp/">Affectify Inc.</a>|
+|<tt>2023-*&nbsp;&nbsp;&nbsp;</tt>|Associate Director, <a href="https://www.dfki.de/en/web/qualifications-networks/international-cooperation/german-japanese">DFKI Lab Japan</a>|
 |<tt>2021-2023</tt>|Co-Founder & Chief Research Officer (CRO), <a href="https://alphaben.app">Alphaben GbR</a>|
 |<tt>2019-2023</tt>|Senior Researcher, <a href="http://www.dfki.de/web">German Research Center for Artificial Intelligence (DFKI)</a>|
 |<tt>2016-2019</tt>|Researcher, <a href="http://www.dfki.de/web">German Research Center for Artificial Intelligence (DFKI)</a>|

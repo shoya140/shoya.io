@@ -7,7 +7,7 @@ eyecatch: "/img/icon_portrait.jpg"
 
 <div class="bio">
     <img src="/img/icon_portrait.jpg" class="image-portrait" width="130px" height="130px" alt="石丸 翔也">
-    <p>大阪公立大学教授・株式会社Affectify代表取締役。2016年に大阪府立大学にて修士 (工学) を取得し、渡欧。カイザースラウテルン工科大学にて博士 (工学) を取得。同大学Junior Professor (PI)、ドイツ人工知能研究センター (DFKI) Senior Researcher、Alphaben CROなどを務め、2023年より帰国して現職。AI技術によって人の知性を拡張する研究に取り組んでいる。「心温計：心の状態を可視化するシステムの開発」でIPA未踏スーパークリエータに認定された。</p>
+    <p>大阪公立大学教授・株式会社Affectify代表取締役。2016年に大阪府立大学にて修士 (工学) を取得し、渡欧。カイザースラウテルン工科大学にて博士 (工学) を取得。同大学Junior Professor (PI)、ドイツ人工知能研究センター (DFKI) Senior Researcher、Alphaben CROなどを務め、2023年より帰国して現職。AI技術によって人の知性を拡張する研究に取り組んでいる [<a href="https://scholar.google.com/citations?user=052bgSAAAAAJ">Google Scholar</a>]。「心温計：心の状態を可視化するシステムの開発」でIPA未踏スーパークリエータに認定された。</p>
 </div>
 
 ![ ](/img/topics.png)
@@ -30,6 +30,7 @@ eyecatch: "/img/icon_portrait.jpg"
 |||
 |:---:|:---|
 |<tt>2023-現在</tt>|<a href="https://affectify.jp/">株式会社Affectify</a> 代表取締役・最高経営責任者 (CEO)|
+|<tt>2023-現在</tt>|<a href="https://www.dfki.de/en/web/qualifications-networks/international-cooperation/german-japanese">ドイツ人工知能研究センター 日本ラボ (DFKI Lab Japan)</a> <span class="no-wrap">アソシエイトディレクター</span>|
 |<tt>2021-2023</tt>|<a href="https://alphaben.app">Alphaben GbR</a> 共同創業者・最高研究責任者 (CRO)|
 |<tt>2019-2023</tt>|<a href="https://www.dfki.de/web/">ドイツ人工知能研究センター (DFKI)</a> <span class="no-wrap">シニアリサーチャー</span>|
 |<tt>2016-2019</tt>|<a href="https://www.dfki.de/web/">ドイツ人工知能研究センター (DFKI)</a> <span class="no-wrap">リサーチャー</span>|
