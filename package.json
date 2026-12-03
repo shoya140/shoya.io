@@ -6,7 +6,9 @@
     "dev": "node scripts/export-xml.js && next-remote-watch contents",
     "build": "node scripts/export-xml.js && next build",
     "start": "next start",
-    "fmt": "prettier --write 'components/**/*.js' 'lib/**/*.js' 'pages/**/*.js' 'styles/**/*.scss' '*.{js, json}'"
+    "fmt": "prettier --write 'components/**/*.js' 'lib/**/*.js' 'pages/**/*.js' 'styles/**/*.scss' '*.{js, json}'",
+    "researchmap": "node scripts/researchmap/sync.js",
+    "researchmap:dois": "node scripts/researchmap/dois.js"
   },
   "dependencies": {
     "bibtex-parse": "^2.1.0",
