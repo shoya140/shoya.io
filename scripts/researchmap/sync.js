@@ -1,7 +1,12 @@
 const fs = require('fs')
 const path = require('path')
 const config = require('./config')
-const { loadPublications, loadCareer, loadProfile } = require('./local')
+const {
+  loadPublications,
+  loadCareer,
+  loadDegreesEn,
+  loadProfile,
+} = require('./local')
 const { loadRemote } = require('./remote')
 const {
   hasJapanese,
@@ -503,20 +508,59 @@ function planCareer(rows, remoteItems, userId) {
   return plan
 }
 
-function planProfile(local, remoteProfile) {
+function planDegrees(remoteDegrees = [], degreesEn) {
+  const changes = []
+  const unresolved = []
+  const degrees = remoteDegrees.map((d) => {
+    const site = degreesEn.find((e) => e.year === yearOf(d.degree_date))
+    const next = {
+      degree: { ...d.degree },
+      degree_institution: { ...d.degree_institution },
+      degree_date: d.degree_date,
+      display_degree: d.display_degree,
+    }
+    if (site?.degree && !next.degree.en) {
+      next.degree.en = site.degree
+      changes.push(`${d.degree?.ja}: 学位名（英語）に「${site.degree}」`)
+    }
+    if (site?.institution && !next.degree_institution.en) {
+      next.degree_institution.en = site.institution
+      changes.push(`${d.degree?.ja}: 授与機関（英語）に「${site.institution}」`)
+    }
+    if (next.degree_institution.en && !next.degree.en) {
+      unresolved.push(d.degree?.ja || d.degree_date)
+    }
+    return compact(next)
+  })
+  return { degrees, changes, unresolved }
+}
+
+function planProfile(local, remoteProfile, degreesEn) {
   const current = remoteProfile.profile || {}
   const same = (a, b) =>
     normalizeKey(stripTags(a)) === normalizeKey(stripTags(b))
   const changedLangs = ['ja', 'en'].filter(
     (l) => local[l] && !same(local[l], current[l])
   )
-  const result = { changedLangs, current, local }
+  const degrees = planDegrees(remoteProfile.degrees, degreesEn)
+  const result = {
+    changedLangs,
+    current,
+    local,
+    degreeChanges: degrees.changes,
+    unresolvedDegrees: degrees.unresolved,
+  }
+  const doc = {}
   if (changedLangs.length) {
+    doc.profile = { ja: local.ja || current.ja, en: local.en || current.en }
+  }
+  // researchmap validates every degree whenever the researcher record is updated,
+  // and requires an English degree name once any English field of that degree is filled
+  if (degrees.changes.length) doc.degrees = degrees.degrees
+  if (Object.keys(doc).length) {
     result.action = {
       update: { type: 'researchers', id: remoteProfile['rm:user_id'] },
-      doc: {
-        profile: { ja: local.ja || current.ja, en: local.en || current.en },
-      },
+      doc,
     }
   }
   return result
@@ -533,9 +577,15 @@ function checkAffiliation(rows, remoteProfile) {
   const rm = [main.affiliation?.ja, main.section?.ja, main.job?.ja]
     .filter(Boolean)
     .join(' ')
+  const siteSection = normalizeKey(current.ja.section)
+  const rmSection = normalizeKey(main.section?.ja)
   const ok =
     similarity(current.ja.job, main.job?.ja) === 1 &&
-    similarity(current.ja.section, main.section?.ja) >= 0.8
+    (similarity(current.ja.section, main.section?.ja) >= 0.8 ||
+      Boolean(
+        rmSection &&
+          (siteSection.includes(rmSection) || rmSection.includes(siteSection))
+      ))
   return { site, rm, ok }
 }
 
@@ -576,7 +626,7 @@ function renderReport({
     '## 基本情報',
     ''
   )
-  if (profile.action) {
+  if (profile.changedLangs.length) {
     push(`- プロフィール文を更新します（${profile.changedLangs.join(', ')}）。`)
     for (const l of profile.changedLangs) {
       push(
@@ -586,6 +636,19 @@ function renderReport({
     }
   } else {
     push('- プロフィール文: 変更なし')
+  }
+  if (profile.degreeChanges.length) {
+    push(
+      '- 学位の英語表記を補います（サイトの英語版の学歴から）。',
+      ...profile.degreeChanges.map((c) => `  - ${c}`)
+    )
+  }
+  if (profile.unresolvedDegrees.length) {
+    push(
+      `- 英語の学位名が空の学位があり、基本情報の更新がエラーになります。researchmapの画面で補ってください: ${profile.unresolvedDegrees.join(
+        '、'
+      )}`
+    )
   }
   if (affiliation && !affiliation.ok) {
     push(
@@ -692,7 +755,7 @@ async function main() {
   const userId = remote.profile['rm:user_id']
   const { items, unlisted } = loadPublications()
   const rows = loadCareer()
-  const profile = planProfile(loadProfile(), remote.profile)
+  const profile = planProfile(loadProfile(), remote.profile, loadDegreesEn())
   const career = planCareer(
     rows,
     remote.achievements.research_experience,
@@ -750,9 +813,13 @@ async function main() {
   )
 
   const summary = [
-    `基本情報: ${profile.action ? 'プロフィール更新 1' : '変更なし'}${
-      affiliation && !affiliation.ok ? '（所属は手動更新が必要）' : ''
-    }`,
+    `基本情報: ${
+      profile.action
+        ? `更新 1（${Object.keys(profile.action.doc)
+            .map((k) => ({ profile: 'プロフィール', degrees: '学位' }[k]))
+            .join('、')}）`
+        : '変更なし'
+    }${affiliation && !affiliation.ok ? '（所属は手動更新が必要）' : ''}`,
     `経歴: 追加 ${career.inserts.length} / 更新 ${career.updates.length} / 変更なし ${career.unchanged.length}`,
     `業績: 追加 ${pubs.inserts.length} / 更新 ${pubs.updates.length} / 変更なし ${pubs.unchanged.length} / 要確認 ${pubs.reviews.length} / researchmapのみ ${pubs.remoteOnly.length}`,
     `インポート用ファイル: ${path.relative(process.cwd(), allFile)}`,

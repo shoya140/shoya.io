@@ -40,6 +40,7 @@ module.exports = {
       misc_type: 'summary_national_conference',
     },
   },
+  educationSection: 'Education',
   careerSections: [
     { ja: '職歴 (大学)', en: 'Academic Work Experience' },
     { ja: '職歴 (企業)', en: 'Industrial Work Experience' },

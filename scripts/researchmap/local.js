@@ -268,6 +268,25 @@ function loadCareer() {
   return rows
 }
 
+function loadDegreesEn() {
+  const en = splitSections(fs.readFileSync(config.paths.indexEn, 'utf8'))
+  const lines = en[config.educationSection]
+  if (!lines)
+    throw new Error(
+      `Section "${config.educationSection}" not found in index.en.md`
+    )
+  return parseTable(lines)
+    .map(([periodCell, body]) => ({ period: parsePeriod(periodCell), body }))
+    .filter(({ period, body }) => period && /<a[^>]*>/.test(body))
+    .map(({ period, body }) => ({
+      year: period.to,
+      degree: stripTags(body.split('<')[0]).replace(/,\s*$/, ''),
+      institution: splitEnOrg(
+        stripTags(body.match(/<a[^>]*>([\s\S]*?)<\/a>/)[1])
+      ).affiliation,
+    }))
+}
+
 function loadProfile() {
   const read = (file) => {
     const html = fs.readFileSync(file, 'utf8')
@@ -277,4 +296,10 @@ function loadProfile() {
   return { ja: read(config.paths.indexJa), en: read(config.paths.indexEn) }
 }
 
-module.exports = { loadPublications, loadCareer, loadProfile, isOwner }
+module.exports = {
+  loadPublications,
+  loadCareer,
+  loadDegreesEn,
+  loadProfile,
+  isOwner,
+}
