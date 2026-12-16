@@ -7,7 +7,7 @@ eyecatch: "/img/icon_portrait.jpg"
 
 <div class="bio">
     <img src="/img/icon_portrait.jpg" class="image-portrait" width="130px" height="130px" alt="Shoya Ishimaru">
-    <p>Shoya Ishimaru is a Professor at Osaka Metropolitan University and the CEO of Affectify Inc. He formerly worked as a Junior Professor (PI) at the University of Kaiserslautern, a Senior Researcher at the German Research Center for Artificial Intelligence (DFKI), and a Co-Founder CRO at Alphaben. He received his PhD in Engineering at the University of Kaiserslautern and the title of MITOU Super Creator by the Ministry of Economy, Trade, and Industry in Japan. His research interest is to invent new technologies augmenting human intellect [<a href="https://scholar.google.com/citations?user=052bgSAAAAAJ">Google Scholar</a>].</p>
+    <p>Shoya Ishimaru is a Professor at Osaka Metropolitan University and the CEO of Affectify Inc. He received his PhD in Engineering from the University of Kaiserslautern, where he later worked as a Junior Professor (PI). He was also a Senior Researcher at the German Research Center for Artificial Intelligence (DFKI) and a Co-Founder CRO at Alphaben before returning to Japan in 2023. His research interest is to invent new technologies augmenting human intellect [<a href="https://scholar.google.com/citations?user=052bgSAAAAAJ">Google Scholar</a>]. He was certified as a MITOU Super Creator by IPA, Japan.</p>
 </div>
 
 ![ ](/img/topics.png)
@@ -31,6 +31,7 @@ eyecatch: "/img/icon_portrait.jpg"
 |:---:|:---|
 |<tt>2023-*&nbsp;&nbsp;&nbsp;</tt>|Co-Founder & Chief Executive Officer (CEO), <a href="https://affectify.jp/">Affectify Inc.</a>|
 |<tt>2023-*&nbsp;&nbsp;&nbsp;</tt>|Associate Director, <a href="https://www.dfki.de/en/web/qualifications-networks/international-cooperation/german-japanese">DFKI Lab Japan</a>|
+|<tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2025</tt>|Visiting Professor, <a href="http://www.dfki.de/web">German Research Center for Artificial Intelligence (DFKI)</a>|
 |<tt>2021-2023</tt>|Co-Founder & Chief Research Officer (CRO), <a href="https://alphaben.app">Alphaben GbR</a>|
 |<tt>2019-2023</tt>|Senior Researcher, <a href="http://www.dfki.de/web">German Research Center for Artificial Intelligence (DFKI)</a>|
 |<tt>2016-2019</tt>|Researcher, <a href="http://www.dfki.de/web">German Research Center for Artificial Intelligence (DFKI)</a>|
@@ -39,6 +40,9 @@ eyecatch: "/img/icon_portrait.jpg"
 
 |||
 |:---:|:---|
+|<tt>2026-*&nbsp;&nbsp;&nbsp;</tt>|PM, <a href="https://kyoto-i-lab.org/">Kyoto Mitou</a>|
+|<tt>2025-*&nbsp;&nbsp;&nbsp;</tt>|PM, <a href="https://www.leadingedge-shikoku.com/">LEADING EDGE Shikoku (Shikoku Mitou)</a>|
+|<tt>2023-*&nbsp;&nbsp;&nbsp;</tt>|PM, <a href="https://kansai-tcc.dle.or.jp/">Kansai Tech Creator Challenge (Kansai Mitou)</a>|
 |<tt>2020-*&nbsp;&nbsp;&nbsp;</tt>|Mentor (PM), <a href="https://jr.mitou.org/">Mitou Junior</a>|
 |<tt>2013-2015</tt>|Engineering mentor, <span class="no-wrap"><a href="http://life-is-tech.com/">Life is Tech, Inc.</a></span>|
 |<tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2015</tt>|Engineering Internship, <span class="no-wrap"><a href="http://www.recruit.jp/">Recruit Holdings Co.</a></span>|
@@ -64,6 +68,7 @@ eyecatch: "/img/icon_portrait.jpg"
 
 |||
 |:---:|:---|
+|<tt>2025</tt>|Jayasankar Santhosh, "Deep Learning and Sensor-Driven Learning Analytics and Augmentation"|
 |<tt>2024</tt>|Ko Watanabe, "Accelerating Knowledge Transfer by Sensing and Actuating Social-Cognitive States"|
 
 ## Master Thesis Supervision
@@ -99,6 +104,9 @@ eyecatch: "/img/icon_portrait.jpg"
 
 |||
 |:---:|:---|
+|<tt>2026 SS</tt>|Frontiers of Engineering Research (Co-lecturing)|
+|<tt>2024-26 SS</tt>|Special Lecture on Information Engineering (Co-lecturing)|
+|<tt>2024-26 SS</tt>|Career Design and Management for Engineers (Co-lecturing)|
 |<tt>2022 WS</tt>|[Neurocognitive Computing](https://modhb.uni-kl.de/mhb/modules/INF-78-51-M-6/)|
 |<tt>2019-22 SS</tt>|[Collaborative Intelligence](https://modhb.uni-kl.de/mhb/modules/INF-71-58-M-5/) (Co-lecturing with Prof. Dengel)|
 
@@ -106,17 +114,32 @@ eyecatch: "/img/icon_portrait.jpg"
 
 |||
 |:---:|:---|
+|<tt>2027-2031</tt>|Principal Investigator, <a href="https://www.jst.go.jp/pr/info/info1892/index.html">JST BOOST, Fostering Researchers in Emerging AI Program (Support for Young Researchers)</a>|
+|<tt>2025-2027</tt>|Co-Investigator, <a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-25K13761/">JSPS Grant-in-Aid for Scientific Research \(C\)</a>|
+|<tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2025</tt>|Principal Investigator, <a href="https://www.tateisi-f.org/">Tateisi Science and Technology Foundation, Research Grant \(A\)</a>|
+|<tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2025</tt>|Principal Investigator, <a href="https://www.okawa-foundation.or.jp/grant-list.php">The Okawa Foundation for Information and Telecommunications, Research Grant 2024</a>|
+|<tt>2024-2029</tt>|Project Member, <a href="https://www.jst.go.jp/aspire/program/assignment/r6_2024top_ai_kise.pdf">JST Adopting Sustainable Partnerships for Innovative Research Ecosystem (ASPIRE)</a>|
+|<tt>2024-2026</tt>|Co-Investigator, <a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-24K02962/">JSPS Grant-in-Aid for Scientific Research \(B\)</a>|
+|<tt>2023-2025</tt>|Co-Investigator, <a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-23KK0188/">JSPS Fund for the Promotion of Joint International Research (International Collaborative Research)</a>|
 |<tt>2020-2023</tt>|Key Researcher, <a href="https://idw-online.de/en/news756007">DFG ANR JST International Call on Artificial Intelligence</a>|
-|<tt>2020-2022</tt>|Co-Investigator, <a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-20KK0235/">JSPS Fostering Joint International Research \(B\)</a>|
+|<tt>2020-2023</tt>|Co-Investigator, <a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-20KK0235/">JSPS Fostering Joint International Research \(B\)</a>|
 |<tt>2020-2022</tt>|Co-Investigator, <a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-20H04213/">JSPS Grant-in-Aid for Scientific Research \(B\)</a>|
 |<tt>2017-2019</tt>|Co-Investigator, <a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-17K00276/">JSPS Grant-in-Aid for Scientific Research \(C\)</a>|
-|<tt>2017-2019</tt>|Representative, <a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-17K12728/">JSPS Grant-in-Aid for Young Scientists (B)</a>|
+|<tt>2017-2019</tt>|Principal Investigator, <a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-17K12728/">JSPS Grant-in-Aid for Young Scientists (B)</a>|
 |<tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2015</tt>|Creator, <a href="https://www.ipa.go.jp/jinzai/mitou/2015/gaiyou_s-4.html">IPA MITOU Exploratory IT Human Resources Project</a>|
 
 ## Organizing
 
 |||
 |:---:|:---|
+|<tt>2027.03</tt>|Program Committee for <a href="https://augmented-humans.org/">Augmented Humans 2027</a>|
+|<tt>2027.01</tt>|Program Committee for <a href="https://abc-research.github.io/">ABC 2027</a>|
+|<tt>2026.06</tt>|Senior Program Committee for <a href="https://aied-conference.org/2026">AIED 2026</a>|
+|<tt>2026.03</tt>|Program Committee for <a href="https://augmented-humans.org/">Augmented Humans 2026</a>|
+|<tt>2025.05</tt>|Program Committee (Short Papers) for <a href="https://etra.acm.org/2025/">ETRA 2025</a>|
+|<tt>2025.03</tt>|Program Committee for <a href="https://augmented-humans.org/">Augmented Humans 2025</a>|
+|<tt>2024.04</tt>|Program Committee for <a href="https://augmented-humans.org/">Augmented Humans 2024</a>|
+|<tt>2023.03</tt>|Program Committee for <a href="https://augmented-humans.org/">Augmented Humans 2023</a>|
 |<tt>2022.09</tt>|Co-Organizer for <a href="https://www.lecycl.org/ubicompiswc22/">LeCycl 2022</a>|
 |<tt>2022.03</tt>|Program Committee for <a href="https://augmented-humans.org/">Augmented Humans 2022</a>|
 |<tt>2021.02</tt>|Program Committee for <a href="https://augmented-humans.org/">Augmented Humans 2021</a>|
@@ -131,12 +154,14 @@ eyecatch: "/img/icon_portrait.jpg"
 
 |||
 |:---:|:---|
+|<tt>2025.09</tt>|Keynote at the 31st Annual Meeting of the Japan Association for College of Technology|
+|<tt>2023.10</tt>|Young Researcher Award (Kyo Tsuneto Memorial Award) at Osaka Metropolitan University|
 |<tt>2020.04</tt>|Best Presentation at <a href="https://asian-chi.github.io/2020/">Asian CHI Symposium 2020</a>|
 |<tt>2019.10</tt>|2nd Place at <a href="http://ligp.gingerapp.co.jp/">Learning Innovation Grand Prix</a>|
 |<tt>2019.05</tt>|PhD with an award <i>summa cum laude</i> (with highest praise)|
 |<tt>2018.10</tt>|Poster Track Honorable Mention at <a href="http://ubicomp.org/ubicomp2018/">UbiComp/ISWC 2018</a>|
-|<tt>2017.07</tt>|Gave a talk at <a href="http://tedxnagoyau.com">TEDxNagouaU</a>|
-|<tt>2016.06</tt>|Certificated as <a href="http://www.meti.go.jp/english/press/2016/0602_01.html">Super Creator by METI and IPA Japan</a>|
+|<tt>2017.07</tt>|Gave a talk at <a href="http://tedxnagoyau.com">TEDxNagoyaU</a>|
+|<tt>2016.06</tt>|Certified as <a href="http://www.meti.go.jp/english/press/2016/0602_01.html">Super Creator by METI and IPA Japan</a>|
 |<tt>2015.11</tt>|<a href="http://shoya.io/ja/posts/honor2/">President's Honor in Osaka Prefecture University</a>|
 |<tt>2015.11</tt>|Semifinal stage of <a href="http://mashupaward.jp/">MashupAwards11</a>|
 |<tt>2015.09</tt>|Best Presentation Award at <a href="http://www.osakafu-u.ac.jp/">Poster Presentation in Osaka Prefecture University</a>:|
