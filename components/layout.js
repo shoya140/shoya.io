@@ -58,39 +58,35 @@ export default function Layout({
           title="shoya.io"
           href="https://shoya.io/opensearch.xml"
         />
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600&display=swap"
-        />
       </Head>
 
       <header className="site-header">
         <div className="wrapper">
           <div className="logo-container">
-            <Link href="/home" as="/">
-              <a
-                className={
-                  'nav-link ' +
-                  (router.asPath === '/' || router.asPath === ''
-                    ? 'nav-active'
-                    : '')
-                }
-              >
-                shoya.io
-              </a>
+            <Link
+              href="/home"
+              as="/"
+              className={
+                'nav-link ' +
+                (router.asPath === '/' || router.asPath === ''
+                  ? 'nav-active'
+                  : '')
+              }
+            >
+              shoya.io
             </Link>
           </div>
           <nav className="nav-container">
             {config.pages.map(({ name, display }) => (
-              <Link href={name} key={name}>
-                <a
-                  className={
-                    'nav-link ' +
-                    (RegExp(name).test(router.asPath) ? 'nav-active' : '')
-                  }
-                >
-                  {display}
-                </a>
+              <Link
+                href={name}
+                key={name}
+                className={
+                  'nav-link ' +
+                  (RegExp(name).test(router.asPath) ? 'nav-active' : '')
+                }
+              >
+                {display}
               </Link>
             ))}
             <div
@@ -150,16 +146,11 @@ export default function Layout({
           <p>
             © 2025
             <Link href="/home" as="/">
-              <a> Shoya Ishimaru</a>
+              {' '}
+              Shoya Ishimaru
             </Link>{' '}
-            |{' '}
-            <Link href="/privacy">
-              <a>Privacy Policy</a>
-            </Link>{' '}
-            |{' '}
-            <Link href="/feed">
-              <a>RSS</a>
-            </Link>
+            | <Link href="/privacy">Privacy Policy</Link> |{' '}
+            <a href="/feed.xml">RSS</a>
           </p>
         </div>
       </div>

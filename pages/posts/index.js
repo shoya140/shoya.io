@@ -48,7 +48,7 @@ export default function Posts({ allPostsData, anotherLocalePostsData }) {
               <li key={id}>
                 {date}&nbsp;
                 <Link href={`/posts/${id}`} locale={anotherLocale}>
-                  <a>{title}</a>
+                  {title}
                 </Link>
               </li>
             ))}

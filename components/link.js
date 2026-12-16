@@ -4,9 +4,7 @@ import Mikan from 'mikanjs'
 export function LinkList({ link, img, title, body }) {
   return (
     <div className="list-container">
-      <Link href={link}>
-        <a />
-      </Link>
+      <Link href={link} />
       <img className="list-img" src={img} />
       <div className="list-text-container">
         <p className="list-body">{m(body)}</p>
@@ -19,9 +17,7 @@ export function LinkList({ link, img, title, body }) {
 export function LinkCard({ link, img, title, body }) {
   return (
     <div className="card">
-      <Link href={link}>
-        <a />
-      </Link>
+      <Link href={link} />
       <div className="card-img-container">
         <img className="card-img" src={img} />
       </div>

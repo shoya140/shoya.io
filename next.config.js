@@ -1,4 +1,7 @@
 module.exports = {
+  // Keep `next dev` from generating AGENTS.md
+  agentRules: false,
+  experimental: { agentUpgrade: false },
   i18n: {
     locales: ['en', 'ja'],
     defaultLocale: 'en',

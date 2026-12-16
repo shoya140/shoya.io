@@ -8,6 +8,13 @@ import '../styles/globals.scss'
 
 Router.events.on('routeChangeComplete', (url) => pageview(url))
 
+const contentReloadUrl =
+  process.env.NODE_ENV === 'development' &&
+  process.env.NEXT_PUBLIC_CONTENT_RELOAD_URL
+if (contentReloadUrl && typeof window !== 'undefined') {
+  new EventSource(contentReloadUrl).onmessage = () => window.location.reload()
+}
+
 function MyApp({ Component, pageProps }) {
   return (
     <>

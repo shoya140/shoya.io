@@ -12,6 +12,15 @@ export default class MyDocument extends Document {
     return (
       <Html>
         <Head>
+          <link
+            rel="preconnect"
+            href="https://fonts.gstatic.com"
+            crossOrigin="anonymous"
+          />
+          <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600&display=swap"
+          />
           <script
             async
             src={`https://www.googletagmanager.com/gtag/js?id=${config.gaTrackingId}`}
