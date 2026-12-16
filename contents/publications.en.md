@@ -4,7 +4,7 @@ title: "Publications"
 
 ## Journal Papers
 
-@[references](ishimaru2027evaluating goyal2027pupil sato2027beverage mitsuyama2026variation cisse2026detect carreon2026using dai2026estimating melo2026senscogar ueshima2026sipsense bhatt2026from mitsuyama2025deep watanabe2025eyeunderstand takita2025comparative iwatsuru2025enhancing watanabe2025trackthink bhatt2025abcde melo2025automatic yamaoka2025img2vocab kennel2025gaze bhatt2024estimating santhosh2024gaze dembinsky2024gaze bhatt2024appearance ramachandra2024enhancing santhosh2024toward santhosh2023multimodal watanabe2023engauge chen2022quantitative vargo2022obtaining watanabe2021discaas brishtel2020mind amft2015making)
+@[references](ishimaru2027evaluating goyal2027pupil sato2027beverage mitsuyama2026variation carreon2026using cisse2026detect dai2026estimating melo2026senscogar ueshima2026sipsense bhatt2026from mitsuyama2026deep iwatsuru2025enhancing watanabe2025trackthink bhatt2025abcde watanabe2025eyeunderstand takita2025comparative melo2025automatic yamaoka2025img2vocab kennel2025gaze bhatt2024estimating santhosh2024gaze dembinsky2024gaze bhatt2024appearance ramachandra2024enhancing santhosh2024toward santhosh2023multimodal watanabe2023engauge chen2022quantitative vargo2022obtaining watanabe2021discaas brishtel2020mind amft2015making)
 
 ## Book Chapters
 
@@ -12,7 +12,7 @@ title: "Publications"
 
 ## Conference Papers
 
-@[references](salman2026parametric yoshida2026aidol cisse2026toward kokado2026expanding uchida2026empowering cisse2025generative cisse2025from yoshida2025push tanaka2025focussense morita2025genaireading suzawa2025augmenting subramanya2025human watanabe2025sensps santhosh2024digital tanaka2024concentration dembinsky2024eye watanabe2024metacognition watanabe2023accelerating watanabe2023trackthinkcamera watanabe2023combining yamaoka2022experience suzawa2022supporting vargo2022learning santhosh2022real watanabe2022how dzsotjan2021power vadiraja2021effects garg2021stress vadiraja2021text ishimaru2020gaze santhosh2020generating maruichi2019self ishimaru2019electrooculography ishimaru2018hypermind jacob2018interest herurkar2018combining ohbayashi2018investigating santhosh2018estimating grossmann2018iql jacob2018gaze brishtel2018assessing ishimaru2017cognitive ishimaru2017towards kise2017quantified ishimaru2017arfled hoffmann2016stres ishimaru2016cognitive ishimaru2016towards ishimaru2016wordometer ishimaru2016reading rigaud2016semi ishimaru2015quantifying kunze2015eye kunze2015quantifying kunze2015smart tanaka2015nekoze ishimaru2015smart ishimaru2014brain ishimaru2014smarter ishimaru2014logging ishimaru2014blink ishimaru2013eyetracking kunze2013reading kunze2013eeg)
+@[references](salman2026parametric yoshida2026aidol cisse2026toward kokado2026expanding uchida2026empowering cisse2025generative cisse2025from yoshida2025push tanaka2025focussense subramanya2025human watanabe2025sensps morita2025genaireading suzawa2025augmenting santhosh2024digital tanaka2024concentration dembinsky2024eye watanabe2024metacognition watanabe2023accelerating watanabe2023trackthinkcamera watanabe2023combining yamaoka2022experience suzawa2022supporting vargo2022learning santhosh2022real watanabe2022how dzsotjan2021power vadiraja2021effects garg2021stress vadiraja2021text ishimaru2020gaze santhosh2020generating maruichi2019self ishimaru2019electrooculography ishimaru2018hypermind jacob2018interest herurkar2018combining ohbayashi2018investigating santhosh2018estimating grossmann2018iql jacob2018gaze brishtel2018assessing ishimaru2017cognitive ishimaru2017towards kise2017quantified ishimaru2017arfled hoffmann2016stres ishimaru2016cognitive ishimaru2016towards ishimaru2016wordometer ishimaru2016reading rigaud2016semi ishimaru2015quantifying kunze2015eye kunze2015quantifying kunze2015smart tanaka2015nekoze ishimaru2015smart ishimaru2014brain ishimaru2014smarter ishimaru2014logging ishimaru2014blink ishimaru2013eyetracking kunze2013reading kunze2013eeg)
 
 ## Miscellaneous (without peer review)
 
@@ -30,7 +30,7 @@ title: "Publications"
 
 1. 洲澤 春樹, 松田 裕貴, 諏訪 博彦, 安本 慶一 and <u>石丸翔也</u>. <b>生成AIを用いたマルチモーダル情報に基づくセルフマネジメントアプリの提案</b>. 2023年度 情報処理学会関西支部 支部大会, 2023.
 
-1. 田中 紀行, 松岡 凜太郎, 渡邊 洸, <u>石丸 翔也</u>, 藤本 まなと and 阿多信吾. <b>マルチモーダルセンシングによる映像授業受講時における集中状態推定システムの検討</b>. 電子情報通信学会2023年ソサイエティ大会, 2023.
+1. 田中 紀行, 松岡 凜太郎, 渡邉 洸, <u>石丸 翔也</u>, 藤本 まなと and 阿多信吾. <b>マルチモーダルセンシングによる映像授業受講時における集中状態推定システムの検討</b>. 電子情報通信学会2023年ソサイエティ大会, 2023.
 
 1. 陳 辰昊, 徳原 耕亮, 荒川 豊, 渡邉 洸 and <u>石丸 翔也</u>. <b>マルチモーダルなマイクロ行動分析に基づく複数人会議の定量化</b>. 人工知能学会全国大会論文集 第36回全国大会 (2022), no. 1P1-GS-10-04, 2022.
 
