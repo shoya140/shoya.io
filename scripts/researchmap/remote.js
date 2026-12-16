@@ -9,6 +9,7 @@ const ACHIEVEMENT_TYPES = [
   'presentations',
   'research_experience',
   'education',
+  'research_projects',
 ]
 
 async function getJson(url) {

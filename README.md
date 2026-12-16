@@ -39,7 +39,7 @@ $ python3 .claude/skills/paper-summaries/scripts/assemble.py --final-dir <work>/
 
 ## researchmap Sync
 
-`scripts/researchmap/` keeps [researchmap](https://researchmap.jp/shoya) in line with this site. The site is the source of truth: `public/bibtex/*.bib` and the sections of `contents/publications.ja.md` for publications, the 職歴 tables of `contents/index.{ja,en}.md` for career, and the bio paragraph for the profile.
+`scripts/researchmap/` keeps [researchmap](https://researchmap.jp/shoya) in line with this site. The site is the source of truth: `public/bibtex/*.bib` and the sections of `contents/publications.ja.md` for publications, the 職歴 tables of `contents/index.{ja,en}.md` for career, the 競争的資金・研究助成 table of `contents/index.ja.md` for research projects, and the bio paragraph for the profile.
 
 ```
 $ yarn researchmap              # fetch researchmap through its public API, compare, and write import files and a report
@@ -54,7 +54,7 @@ The outputs go to `local/researchmap/`:
 
 To apply the changes, sign in to researchmap, open 設定 > 研究者・業績インポート, upload `import/all.jsonl`, run 整合性チェック without importing immediately, review the result, and then import. The script does not change the main affiliation in 基本情報, because researchmap requires private fields (所属区分, 職階) for it; edit it on the 基本情報 page.
 
-How the publication sections map to researchmap is set in `scripts/researchmap/config.js`: 論文誌 and 国際会議の予稿 become 論文, 書籍 (分担著) becomes 書籍等出版物 (分担執筆), and その他 (査読なし) and 国内会議の予稿 become MISC. The career tables show years only; to send exact months to researchmap, add them to `careerDates` in the same file.
+How the publication sections map to researchmap is set in `scripts/researchmap/config.js`: 論文誌 and 国際会議の予稿 become 論文, 書籍 (分担著) becomes 書籍等出版物 (分担執筆), and その他 (査読なし) and 国内会議の予稿 become MISC. The career tables show years only; to send exact months to researchmap, add them to `careerDates` in the same file. The grant table does not show project titles, so each row also needs an entry in `scripts/researchmap/grants.js`, keyed by the link of the row; rows without an entry are listed in the report.
 
 ## Archived Repositories
 

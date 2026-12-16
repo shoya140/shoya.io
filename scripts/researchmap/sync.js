@@ -4,6 +4,7 @@ const config = require('./config')
 const {
   loadPublications,
   loadCareer,
+  loadGrants,
   loadDegreesEn,
   loadProfile,
 } = require('./local')
@@ -28,6 +29,7 @@ const PUBLICATION_TYPES = [
 const TYPE_LABELS = {
   researchers: '基本情報',
   research_experience: '経歴',
+  research_projects: '研究課題',
   published_papers: '論文',
   misc: 'MISC',
   books_etc: '書籍等出版物',
@@ -508,6 +510,101 @@ function planCareer(rows, remoteItems, userId) {
   return plan
 }
 
+function scoreGrant(grant, r) {
+  if (grant.number && r.identifiers?.grant_number?.includes(grant.number))
+    return 1.1
+  const titles = Object.values(r.research_project_title || {})
+  return Math.max(
+    0,
+    ...Object.values(grant.title).flatMap((a) =>
+      titles.map((b) => similarity(a, b))
+    )
+  )
+}
+
+function grantDoc(grant) {
+  return compact({
+    research_project_title: grant.title,
+    investigators: { ja: grant.investigators.map((name) => ({ name })) },
+    offer_organization: grant.organization,
+    system_name: grant.system,
+    category: grant.category,
+    from_date: grant.from,
+    to_date: grant.to,
+    research_project_owner_role: grant.role,
+    fund_type: grant.fundType,
+    is_international_collaboration: grant.international,
+    identifiers: grant.number ? { grant_number: [grant.number] } : undefined,
+  })
+}
+
+function diffGrant(grant, r) {
+  const doc = {}
+  const changes = []
+  for (const [field, label, value] of [
+    ['from_date', '開始年月', grant.from],
+    ['to_date', '終了年月', grant.to],
+  ]) {
+    if (r[field] !== value) {
+      doc[field] = value
+      changes.push({ label, from: r[field] ?? '', to: value })
+    }
+  }
+  if (!r.research_project_owner_role) {
+    doc.research_project_owner_role = grant.role
+    changes.push({ label: '担当区分', from: '', to: grant.role })
+  }
+  return { doc, changes }
+}
+
+function planGrants({ grants, missing }, remoteItems, userId) {
+  const plan = {
+    inserts: [],
+    updates: [],
+    unchanged: [],
+    remoteOnly: [],
+    missing,
+    skipped: !remoteItems,
+  }
+  if (plan.skipped) return plan
+  const pairs = []
+  for (const grant of grants) {
+    for (const r of remoteItems) {
+      const score = scoreGrant(grant, r)
+      if (score >= MATCH_THRESHOLD) pairs.push({ grant, r, score })
+    }
+  }
+  const { result: matches, usedRight } = greedyAssign(
+    pairs,
+    (p) => p.grant.id,
+    (p) => p.r['rm:id']
+  )
+  const type = 'research_projects'
+  for (const grant of grants) {
+    const match = matches.get(grant.id)
+    if (!match) {
+      plan.inserts.push({
+        grant,
+        action: { insert: { type, user_id: userId }, merge: grantDoc(grant) },
+      })
+      continue
+    }
+    const { doc, changes } = diffGrant(grant, match.r)
+    if (!changes.length) {
+      plan.unchanged.push({ grant, r: match.r })
+      continue
+    }
+    plan.updates.push({
+      grant,
+      r: match.r,
+      changes,
+      action: { update: { type, id: match.r['rm:id'] }, doc },
+    })
+  }
+  plan.remoteOnly = remoteItems.filter((r) => !usedRight.has(r['rm:id']))
+  return plan
+}
+
 function planDegrees(remoteDegrees = [], degreesEn) {
   const changes = []
   const unresolved = []
@@ -600,10 +697,55 @@ function describeRemote(type, r) {
   }）${remoteTitleOf(type, r)}`
 }
 
+function renderGrants(plan) {
+  const lines = ['', '## 研究課題（共同研究・競争的資金等）', '']
+  if (plan.skipped) {
+    lines.push(
+      '- 保存済みのデータに研究課題が含まれていないため、比較していません。--offline を付けずに実行してください。'
+    )
+    return lines
+  }
+  const label = (title, from, to) =>
+    `- ${title.ja || title.en}（${periodLabel(from, to)}）`
+  const ofGrant = ({ grant }) => label(grant.title, grant.from, grant.to)
+  const ofRemote = (r) =>
+    `${label(r.research_project_title, r.from_date, r.to_date)} rm:id ${
+      r['rm:id']
+    }`
+  lines.push(`### 追加（${plan.inserts.length}）`, '')
+  for (const x of plan.inserts) lines.push(`${ofGrant(x)} ${x.grant.name}`)
+  lines.push('', `### 更新（${plan.updates.length}）`, '')
+  for (const { r, changes } of plan.updates) {
+    lines.push(ofRemote(r))
+    for (const c of changes)
+      lines.push(`  - ${c.label}: ${c.from || '（空）'} → ${c.to}`)
+  }
+  lines.push('', `### 変更なし（${plan.unchanged.length}）`, '')
+  lines.push(...plan.unchanged.map(ofGrant))
+  if (plan.remoteOnly.length) {
+    lines.push(
+      '',
+      `### researchmapにだけある研究課題（${plan.remoteOnly.length}）`,
+      '',
+      ...plan.remoteOnly.map(ofRemote)
+    )
+  }
+  if (plan.missing.length) {
+    lines.push(
+      '',
+      `### scripts/researchmap/grants.js に詳細がない行（${plan.missing.length}）`,
+      '',
+      ...plan.missing.map((name) => `- ${name}`)
+    )
+  }
+  return lines
+}
+
 function renderReport({
   remote,
   pubs,
   career,
+  grants,
   profile,
   affiliation,
   unlisted,
@@ -693,6 +835,8 @@ function renderReport({
       )
   }
 
+  push(...renderGrants(grants))
+
   push('', '## 業績（論文・MISC・書籍）', '')
   push(`### 追加（${pubs.inserts.length}）`, '')
   for (const { item } of pubs.inserts) {
@@ -761,6 +905,11 @@ async function main() {
     remote.achievements.research_experience,
     userId
   )
+  const grants = planGrants(
+    loadGrants(),
+    remote.achievements.research_projects,
+    userId
+  )
   const pubs = planPublications(items, remote, userId)
   const affiliation = checkAffiliation(rows, remote.profile)
 
@@ -770,6 +919,8 @@ async function main() {
   if (profile.action) add('researchers', profile.action)
   for (const x of [...career.inserts, ...career.updates])
     add('research_experience', x.action)
+  for (const x of [...grants.inserts, ...grants.updates])
+    add('research_projects', x.action)
   for (const x of [...pubs.updates, ...pubs.inserts]) {
     add(x.item.mapping.type, x.action)
   }
@@ -781,6 +932,7 @@ async function main() {
   const order = [
     'researchers',
     'research_experience',
+    'research_projects',
     'published_papers',
     'misc',
     'books_etc',
@@ -805,6 +957,7 @@ async function main() {
       remote,
       pubs,
       career,
+      grants,
       profile,
       affiliation,
       unlisted,
@@ -821,6 +974,9 @@ async function main() {
         : '変更なし'
     }${affiliation && !affiliation.ok ? '（所属は手動更新が必要）' : ''}`,
     `経歴: 追加 ${career.inserts.length} / 更新 ${career.updates.length} / 変更なし ${career.unchanged.length}`,
+    grants.skipped
+      ? '研究課題: 保存済みのデータにないため未比較'
+      : `研究課題: 追加 ${grants.inserts.length} / 更新 ${grants.updates.length} / 変更なし ${grants.unchanged.length} / 詳細なし ${grants.missing.length}`,
     `業績: 追加 ${pubs.inserts.length} / 更新 ${pubs.updates.length} / 変更なし ${pubs.unchanged.length} / 要確認 ${pubs.reviews.length} / researchmapのみ ${pubs.remoteOnly.length}`,
     `インポート用ファイル: ${path.relative(process.cwd(), allFile)}`,
     `レポート: ${path.relative(process.cwd(), reportFile)}`,

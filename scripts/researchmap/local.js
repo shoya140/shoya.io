@@ -2,6 +2,7 @@ const fs = require('fs')
 const path = require('path')
 const bibtexParse = require('bibtex-parse')
 const config = require('./config')
+const grantDetails = require('./grants')
 const {
   decodeLatex,
   hasJapanese,
@@ -268,6 +269,30 @@ function loadCareer() {
   return rows
 }
 
+function loadGrants() {
+  const sections = splitSections(fs.readFileSync(config.paths.indexJa, 'utf8'))
+  const lines = sections[config.grantSection]
+  if (!lines)
+    throw new Error(`Section "${config.grantSection}" not found in index.ja.md`)
+  const grants = []
+  const missing = []
+  for (const [periodCell, body] of parseTable(lines)) {
+    if (!parsePeriod(periodCell)) continue
+    const link = body.match(/<a[^>]*href="([^"]+)"/)?.[1]
+    const name = stripTags(
+      body.match(/<a[^>]*>([\s\S]*?)<\/a>/)?.[1] || body
+    ).replace(/\\([()])/g, '$1')
+    const roleText = stripTags(body.replace(/<a[^>]*>[\s\S]*?<\/a>/, ''))
+    const role = config.grantRoles[roleText.replace(/\s*\(.*\)$/, '')]
+    if (!grantDetails[link] || !role) {
+      missing.push(`${name} ${roleText}`)
+      continue
+    }
+    grants.push({ id: link, name, role, ...grantDetails[link] })
+  }
+  return { grants, missing }
+}
+
 function loadDegreesEn() {
   const en = splitSections(fs.readFileSync(config.paths.indexEn, 'utf8'))
   const lines = en[config.educationSection]
@@ -299,6 +324,7 @@ function loadProfile() {
 module.exports = {
   loadPublications,
   loadCareer,
+  loadGrants,
   loadDegreesEn,
   loadProfile,
   isOwner,
