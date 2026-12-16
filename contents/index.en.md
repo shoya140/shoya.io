@@ -1,7 +1,7 @@
 ---
 title: "Prof. Dr. Shoya Ishimaru"
 keywords: ["Shoya Ishimaru", "Ishimaru Shoya", "石丸 翔也", "石丸翔也", "Shoya", "Ishimaru", "shoya140", "大阪公立大学", "OMU", "Alphaben", "DFKI", "ドイツ人工知能研究センター", "Kaiserslautern", "Portfolio", "ポートフォリオ"]
-description: "Dr. Shoya Ishimaru is a Professor at Osaka Metropolitan University and a Co-Founder CEO of Affectify Inc. His research interest is to invent new technologies augmenting human intellect."
+description: "Dr. Shoya Ishimaru is a Professor at Osaka Metropolitan University and the Founder and CEO of Affectify Inc. His research interest is to invent new technologies augmenting human intellect."
 eyecatch: "/img/icon_portrait.jpg"
 ---
 
@@ -29,7 +29,7 @@ eyecatch: "/img/icon_portrait.jpg"
 
 |||
 |:---:|:---|
-|<tt>2023-*&nbsp;&nbsp;&nbsp;</tt>|Co-Founder & Chief Executive Officer (CEO), <a href="https://affectify.jp/">Affectify Inc.</a>|
+|<tt>2023-*&nbsp;&nbsp;&nbsp;</tt>|Founder & Chief Executive Officer (CEO), <a href="https://affectify.jp/">Affectify Inc.</a>|
 |<tt>2023-*&nbsp;&nbsp;&nbsp;</tt>|Associate Director, <a href="https://www.dfki.de/en/web/qualifications-networks/international-cooperation/german-japanese">DFKI Lab Japan</a>|
 |<tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2025</tt>|Visiting Professor, <a href="http://www.dfki.de/web">German Research Center for Artificial Intelligence (DFKI)</a>|
 |<tt>2021-2023</tt>|Co-Founder & Chief Research Officer (CRO), <a href="https://alphaben.app">Alphaben GbR</a>|

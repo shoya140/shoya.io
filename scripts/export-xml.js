@@ -8,7 +8,7 @@ const site = {
   title: 'shoya.io',
   url: 'https://shoya.io',
   description:
-    'Dr. Shoya Ishimaru is a Professor at Osaka Metropolitan University and a Co-Founder CEO of Affectify Inc. His research interest is to invent new technologies augmenting human intellect.',
+    'Dr. Shoya Ishimaru is a Professor at Osaka Metropolitan University and the Founder and CEO of Affectify Inc. His research interest is to invent new technologies augmenting human intellect.',
 }
 
 const staticPages = [
