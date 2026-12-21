@@ -767,6 +767,16 @@ li.reference {
   margin-bottom: 0.5rem;
 }
 
+.reference-link {
+  display: inline-block;
+  margin-right: 0.25rem;
+  padding: 0 0.4rem;
+  border: 1px solid $quote-border-color;
+  border-radius: 2px;
+  font-size: $small-font-size;
+  line-height: $base-line-height;
+}
+
 .anchor-position {
   display: block;
   position: relative;
