@@ -2,6 +2,9 @@ module.exports = {
   // Keep `next dev` from generating AGENTS.md
   agentRules: false,
   experimental: { agentUpgrade: false },
+  // Pages only check that these PDFs exist at build time. Bundling them would
+  // push every function over Vercel's 250 MB limit.
+  outputFileTracingExcludes: { '/*': ['./public/preprint/**/*'] },
   i18n: {
     locales: ['en', 'ja'],
     defaultLocale: 'en',
