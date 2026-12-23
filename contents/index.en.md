@@ -148,7 +148,7 @@ eyecatch: "/img/icon_portrait.jpg"
 |<tt>2019.03</tt>|Program Committee for <a href="https://perpersuasion.ubi-lab.com/?fbclid=IwAR1QiuoopBcAkAVmGFygEcY4mYqrO-KjhzXZF664nhMdBb1uK1o5tFp7E4I">PerPersuasion 2019</a>|
 |<tt>2018.10</tt>|Program Committee for <a href="http://www.dfki.uni-kl.de/~kieni/read2018/">READ 2018</a>|
 |<tt>2015.03</tt>|Co-Organizer for <a href="http://recruit-jinji.jp/adf_fes2015/">Application Developer Festival 2015</a>|
-|<tt>Reviewing</tt>|IMWUT, IEEE Pervasive, IEEE Access, IJDAR, Sensors, Mathematics, IPSJ, CHI, ISWC, IUI, AHs, MobileHCI|
+|<tt>Reviewing</tt>|IMWUT, IEEE Pervasive, IEEE Access, Scientific Reports, IJDAR, Sustainability, Mathematics, IPSJ, CHI, ISWC, ETRA, IUI, AIED, AHs, ABC, ICPR, MobileHCI|
 
 ## Awards and Honorable Activities
 
