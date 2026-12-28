@@ -132,6 +132,7 @@ eyecatch: "/img/icon_portrait.jpg"
 
 |||
 |:---:|:---|
+|<tt>2027.07</tt>|<a href="https://aied-conference.com/2027">AIED 2027</a> Senior Program Committee|
 |<tt>2027.03</tt>|<a href="https://augmented-humans.org/">Augmented Humans 2027</a> Program Committee|
 |<tt>2027.01</tt>|<a href="https://abc-research.github.io/">ABC 2027</a> Program Committee|
 |<tt>2026.06</tt>|<a href="https://aied-conference.org/2026">AIED 2026</a> Senior Program Committee|
